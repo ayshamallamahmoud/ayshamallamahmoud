@@ -1,6 +1,6 @@
 # Aysha Mallamahmoud
 
-Software Engineering student at Istanbul Sağlık ve Teknoloji University (expected 2027), interested in AI and machine learning applications.
+4th year Software Engineering student at Istanbul Sağlık ve Teknoloji University.
 
 ## Experience
 
